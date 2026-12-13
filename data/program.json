@@ -1,7 +1,577 @@
 {
  "app": "Hybrid ProGram",
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-13",
  "weeks": [
+  {
+   "program": "Hybrid ProGram E",
+   "number": 27,
+   "notes": [
+    "Ragazzi da questa settimana metto una seconda opzione nei lavori di forza col bilanciere e nei workout per chi non fa gare di CrossFit durante l'anno, in modo tale da lasciare lo stimolo allenante neurale ma spostando la preparazione dal weightlifting alla forza lenta di base (squat/stacchi/spinte verticali e orizzontali/tirate).",
+    {
+     "callout": "La scelta è consigliata per chi è iscritto alle gare <b>ATHX</b> e/o <b>Hyrox</b>."
+    },
+    "Nei lavori di ginnastica come sempre ci saranno le varie scalature per rendere l'allenamento il più personalizzato e efficace possibile.",
+    {
+     "callout": "<b>Pull-up, rope climb, T2B e sandbag clean</b> sono esercizi presenti negli eventi della Steelman.",
+     "neutral": true
+    }
+   ],
+   "sessions": [
+    {
+     "id": "run",
+     "tab": "Run",
+     "icon": "run",
+     "title": "Soglia + brillantezza",
+     "summary": "4×1500 m in Z4, poi 6×300 m in Z5",
+     "blocks": [
+      {
+       "title": "Run work",
+       "badge": "Obbligatorio",
+       "note": "Ragazzi nella prima parte facciamo 4 volte 1.500 m senza strappare, mantenendo il passo consigliato. Dopo 3′ di pausa completa facciamo 6 volte i 300 m in Z5 per tenere sveglia la frequenza di passo.",
+       "lines": [
+        {
+         "q": "2 km",
+         "t": "Warm up"
+        },
+        {
+         "q": "4",
+         "t": "Allunghi da 80 m",
+         "r": "8 m di recupero corsa lenta",
+         "s": "nel testo originale: «8mt recupero corsa lenta» (probabile 80 m)"
+        },
+        {
+         "q": "4×",
+         "t": "1500 m",
+         "z": "Z4",
+         "r": "1′30″ rest",
+         "s": "oppure nuovo passo 10 km −3/5″ a km"
+        },
+        {
+         "t": "Poi 3′ di recupero camminando o correndo pianissimo"
+        },
+        {
+         "q": "6×",
+         "t": "300 m",
+         "z": "Z5",
+         "r": "1′30″ rest",
+         "s": "oppure nuovo passo 10 km −15/20″ a km"
+        },
+        {
+         "q": "1 km",
+         "t": "Cool down"
+        }
+       ],
+       "callout": "<b>Nutrizione:</b> integra con 60/80 g di carboidrati all'ora.",
+       "calcs": [
+        {
+         "kind": "pace",
+         "key": "p10k",
+         "label": "Il tuo nuovo passo 10 km",
+         "outs": [
+          {
+           "label": "1500 · −3″",
+           "off": -3
+          },
+          {
+           "label": "1500 · −5″",
+           "off": -5
+          },
+          {
+           "label": "300 · −15″",
+           "off": -15
+          },
+          {
+           "label": "300 · −20″",
+           "off": -20
+          }
+         ]
+        }
+       ],
+       "score": {
+        "type": "run"
+       }
+      }
+     ]
+    },
+    {
+     "id": "forza",
+     "tab": "Forza",
+     "icon": "bar",
+     "title": "Strength + metcon",
+     "summary": "Bench e squat 3×2 all'85%, metcon for time C2B e sandbag clean, sled push facoltativo",
+     "blocks": [
+      {
+       "title": "Strength",
+       "badge": "Bilanciere",
+       "lines": [
+        {
+         "pre": "A",
+         "q": "3×2",
+         "t": "Bench press",
+         "z": "85%"
+        },
+        {
+         "pre": "B",
+         "q": "3×2",
+         "t": "Back squat",
+         "z": "85%"
+        },
+        {
+         "pre": "C",
+         "q": "4×8",
+         "t": "Reverse lunges alternati",
+         "s": "bilanciere in back, da fare al 40% di 1 km back squat"
+        }
+       ],
+       "callout": "<b>Se hai gare di CrossFit:</b> fai snatch e clean &amp; jerk, mantenendo serie e percentuali.",
+       "calcs": [
+        {
+         "kind": "pct",
+         "key": "rm-bench-press",
+         "label": "1RM bench press",
+         "unit": "kg",
+         "outs": [
+          {
+           "label": "85%",
+           "pct": 85
+          }
+         ]
+        },
+        {
+         "kind": "pct",
+         "key": "rm-back-squat",
+         "label": "1RM back squat",
+         "unit": "kg",
+         "outs": [
+          {
+           "label": "Squat 85%",
+           "pct": 85
+          },
+          {
+           "label": "Affondi 40%",
+           "pct": 40
+          }
+         ]
+        }
+       ],
+       "score": {
+        "type": "strength"
+       }
+      },
+      {
+       "title": "Metcon",
+       "badge": "For time",
+       "note": "Schema: 21/3 18/3 15/3 12/3 9/3",
+       "lines": [
+        {
+         "t": "C2B pull ups"
+        },
+        {
+         "t": "Sandbag clean"
+        }
+       ],
+       "loads": [
+        {
+         "n": "Sandbag clean",
+         "rx": "150/100 lb",
+         "sc": "100/70 lb"
+        }
+       ],
+       "callout": "<b>Se non hai le sandbag:</b> lavora con i deadlift 150/110 kg (scaled 120/90 kg).",
+       "score": {
+        "type": "fortime",
+        "divisions": [
+         "Rx",
+         "Scaled"
+        ]
+       }
+      },
+      {
+       "title": "Sled push work",
+       "badge": "Facoltativo",
+       "lines": [
+        {
+         "q": "6×15 m",
+         "t": "Sled push",
+         "s": "a carico gara",
+         "r": "45″ rest tra le serie"
+        }
+       ],
+       "score": false
+      }
+     ]
+    },
+    {
+     "id": "bike",
+     "tab": "Bike",
+     "icon": "bike",
+     "title": "Bike work 8×5′",
+     "summary": "8×5′ in Z3/Z4 a 55 rpm con 2′ di recupero attivo",
+     "blocks": [
+      {
+       "title": "Bike work",
+       "badge": "Obbligatorio",
+       "lines": [
+        {
+         "q": "8×5′",
+         "t": "A 55 rpm in posizione se hai la crono",
+         "z": "Z3–Z4",
+         "r": "2′ ar"
+        }
+       ],
+       "callout": "<b>Nutrizione:</b> 60 g di carboidrati all'ora.",
+       "score": {
+        "type": "bike"
+       }
+      }
+     ]
+    },
+    {
+     "id": "metcon",
+     "tab": "Metcon",
+     "icon": "kb",
+     "title": "Metcon + ski + row",
+     "summary": "3 rft T2B, lunges, burpee e ski, poi 4×1500 m ski e 30×250 m row",
+     "blocks": [
+      {
+       "title": "Metcon",
+       "badge": "3 rft",
+       "lines": [
+        {
+         "q": "20",
+         "t": "T2B"
+        },
+        {
+         "q": "20 m",
+         "t": "Lunges",
+         "s": "1 db overhead 22.5/15 kg"
+        },
+        {
+         "q": "20",
+         "t": "Lateral burpees over db"
+        },
+        {
+         "q": "1 km",
+         "t": "Ski"
+        }
+       ],
+       "score": {
+        "type": "fortime",
+        "divisions": [
+         "Rx",
+         "Scaled"
+        ]
+       }
+      },
+      {
+       "title": "Ski work",
+       "badge": "Obbligatorio",
+       "lines": [
+        {
+         "q": "4×",
+         "t": "1500 m",
+         "z": "Z3–Z4",
+         "r": "1′ rest"
+        }
+       ],
+       "score": {
+        "type": "erg"
+       }
+      },
+      {
+       "title": "Row work",
+       "badge": "Obbligatorio",
+       "lines": [
+        {
+         "q": "30×",
+         "t": "250 m",
+         "z": "Z2–Z3",
+         "r": "40″ rest"
+        }
+       ],
+       "score": {
+        "type": "erg"
+       }
+      }
+     ]
+    },
+    {
+     "id": "swim",
+     "tab": "Swim",
+     "icon": "swim",
+     "title": "Swim + forza + lavoro Hyrox",
+     "summary": "Nuoto vo2max in tre livelli, forza e 5 rft Hyrox facoltativi",
+     "blocks": [
+      {
+       "title": "Swim work",
+       "badge": "Obbligatorio",
+       "levels": {
+        "Élite": [
+         {
+          "pre": "A",
+          "q": "400 m",
+          "t": "Riscaldamento",
+          "m": 400
+         },
+         {
+          "pre": "B",
+          "t": "Rest",
+          "r": "1′ rest"
+         },
+         {
+          "pre": "C",
+          "q": "12×50",
+          "t": "Nuotato bene facendo una progressione di velocità gli ultimi 10 m",
+          "r": "25″ rest",
+          "m": 600
+         },
+         {
+          "pre": "D",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "E",
+          "q": "4×25",
+          "t": "Primi 10 m velocissimi e recuperando sciolto fino a fine vasca",
+          "r": "40″ rest",
+          "m": 100
+         },
+         {
+          "pre": "F",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "G",
+          "q": "6×",
+          "t": "Lavoro di vo2max: 2×25 m con 30″ rest, 1×50 m con 10″ rest, 1×50 m di recupero attivo nuotando piano a stile o a dorso con 1′ di recupero",
+          "s": "Il lavoro è da fare alla massima velocità.",
+          "m": 900
+         },
+         {
+          "pre": "H",
+          "q": "400 m",
+          "t": "Sciolti di defaticamento",
+          "m": 400
+         }
+        ],
+        "Regular": [
+         {
+          "pre": "A",
+          "q": "200 m",
+          "t": "Riscaldamento",
+          "m": 200
+         },
+         {
+          "pre": "B",
+          "t": "Rest",
+          "r": "1′ rest"
+         },
+         {
+          "pre": "C",
+          "q": "8×50",
+          "t": "Nuotato bene facendo una progressione di velocità gli ultimi 10 m",
+          "r": "25″ rest",
+          "m": 400
+         },
+         {
+          "pre": "D",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "E",
+          "q": "4×25",
+          "t": "Primi 10 m velocissimi e recuperando sciolto fino a fine vasca",
+          "r": "40″ rest",
+          "m": 100
+         },
+         {
+          "pre": "F",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "G",
+          "q": "5×",
+          "t": "Lavoro di vo2max: 2×25 m con 30″ rest, 1×50 m con 10″ rest, 1×50 m di recupero attivo nuotando piano a stile o a dorso con 1′ di recupero",
+          "s": "Il lavoro è da fare alla massima velocità.",
+          "m": 750
+         },
+         {
+          "pre": "H",
+          "q": "200 m",
+          "t": "Sciolti di defaticamento",
+          "m": 200
+         }
+        ],
+        "Beginner": [
+         {
+          "pre": "A",
+          "q": "200 m",
+          "t": "Riscaldamento",
+          "m": 200
+         },
+         {
+          "pre": "B",
+          "t": "Rest",
+          "r": "1′ rest"
+         },
+         {
+          "pre": "C",
+          "q": "6×50",
+          "t": "Nuotato bene facendo una progressione di velocità gli ultimi 10 m",
+          "r": "25″ rest",
+          "m": 300
+         },
+         {
+          "pre": "D",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "E",
+          "q": "4×25",
+          "t": "Primi 10 m velocissimi e recuperando sciolto fino a fine vasca",
+          "r": "40″ rest",
+          "m": 100
+         },
+         {
+          "pre": "F",
+          "t": "Rest",
+          "r": "90″ rest"
+         },
+         {
+          "pre": "G",
+          "q": "4×",
+          "t": "Lavoro di vo2max: 2×25 m con 30″ rest, 1×50 m con 10″ rest, 1×50 m di recupero attivo nuotando piano a stile o a dorso con 1′ di recupero",
+          "s": "Il lavoro è da fare alla massima velocità.",
+          "m": 600
+         },
+         {
+          "pre": "H",
+          "q": "200 m",
+          "t": "Sciolti di defaticamento",
+          "m": 200
+         }
+        ]
+       },
+       "score": {
+        "type": "swim"
+       }
+      },
+      {
+       "title": "Strength",
+       "badge": "Facoltativo",
+       "note": "Potete fare la sessione di forza del day 4 opzionale mantenendo serie e ripetizioni. Se non fate CF e volete farne un'altra di forza di base sostituite gli esercizi con:",
+       "lines": [
+        {
+         "t": "Military press"
+        },
+        {
+         "t": "Deadlift"
+        },
+        {
+         "t": "Pendlay row"
+        }
+       ],
+       "score": false
+      },
+      {
+       "title": "Lavoro Hyrox",
+       "badge": "Facoltativo",
+       "note": "5 rft",
+       "lines": [
+        {
+         "q": "400 m",
+         "t": "Run"
+        },
+        {
+         "q": "30",
+         "t": "Wall ball",
+         "s": "9/6 kg"
+        },
+        {
+         "q": "400 m",
+         "t": "Run"
+        }
+       ],
+       "callout": "90″ rest tra i round.",
+       "score": {
+        "type": "fortime"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bikerun",
+     "tab": "Bike+Run",
+     "icon": "bike",
+     "title": "Bike + run",
+     "summary": "8×5′ in Z3/Z4 in bici, poi 5×1200 m in Z4",
+     "optional": true,
+     "blocks": [
+      {
+       "title": "Bike work",
+       "badge": "Facoltativo",
+       "lines": [
+        {
+         "q": "8×5′",
+         "t": "A 55 rpm in posizione se hai la crono",
+         "z": "Z3–Z4",
+         "r": "2′ ar"
+        }
+       ],
+       "callout": "<b>Nutrizione:</b> 60 g di carboidrati all'ora.",
+       "score": {
+        "type": "bike"
+       }
+      },
+      {
+       "title": "Run work",
+       "badge": "Facoltativo",
+       "note": "Soglia estensiva. Il concetto è sempre la massima regolarità: se non arrivate all'ultima ripetuta uguale o poco più veloce della prima siete partiti troppo forte. Restate in Z4 piena.",
+       "lines": [
+        {
+         "q": "2 km",
+         "t": "Warm up"
+        },
+        {
+         "q": "5×",
+         "t": "1200 m",
+         "z": "Z4",
+         "r": "1′15″ rest",
+         "s": "oppure nuovo passo 10 km −5″ a km"
+        },
+        {
+         "q": "1 km",
+         "t": "Cool down"
+        }
+       ],
+       "callout": "<b>Nutrizione:</b> 60 g di carboidrati all'ora.",
+       "calcs": [
+        {
+         "kind": "pace",
+         "key": "p10k",
+         "label": "Il tuo nuovo passo 10 km",
+         "outs": [
+          {
+           "label": "Passo 1200 · −5″",
+           "off": -5
+          }
+         ]
+        }
+       ],
+       "score": {
+        "type": "run"
+       }
+      }
+     ]
+    }
+   ],
+   "publishedAt": "2026-12-13"
+  },
   {
    "program": "Hybrid ProGram E",
    "number": 26,
